@@ -366,26 +366,46 @@
         <h2 class="section-title">Abstract</h2>
         <p class="abstract-text">
           Recent years have witnessed the remarkable success of diffusion models, especially in various image-customized
-          tasks. Work on single-IP removal has made notable advances by leveraging explicit mask guidance and
-          semantic-aware inpainting. However, existing single-IP methods still suffer from significant "IP-Overlapping"
-          issues, particularly under IP-IP occlusions, IP-object entanglements, and IP-background ambiguities. Although
-          these approaches often rely on curated datasets, they continue to struggle with dense occlusions, intricate
-          backgrounds, and the lack of comprehensive data capturing diverse real-world IP interactions, which further
-          limits their robustness and generalization.
+          tasks.
+          Previous works have achieved notable advances on simple human-oriented erasing task by leveraging explicit
+          mask guidance
+          and semantic-aware inpainting paradigm. Despite these progresses, existing methods still struggle with
+          significant human
+          removal challenges raised by “Multi-IP Interactions” under more complex realistic scenarios such as
+          human-human
+          occlusions, human-object entanglements and human-background interferences. These approaches are typically
+          limited by: 1)
+          Dataset deficiency. They often lack large scale multi-IP datasets, especially those covering complex scenarios
+          such as
+          dense occlusions, camouflaged or distracted backgrounds and diverse IP interactions. 2) Lack of spatial
+          decoupling. Most
+          methods lack effective spatial decoupling strategies to disentangle different foreground instances from the
+          background,
+          which limits their ability to achieve targeted human removal and clear background inpainting. These
+          limitations result
+          in performance degradation in precisely erasing overlapping individuals and restoring occluded regions in
+          real-world
+          scenes. In this work, we first introduce a high-quality human erasing dataset, MILD dataset, capturing diverse
+          pose
+          variations, occlusions, and complex backgrounds in multi-IP interactive scenarios.
         </p>
         <p class="abstract-text">
-          In this work, we introduce <span class="highlight">Multi-Instance Layered Diffusion (MILD)</span>, a novel
-          strategy that redefines human erasing as a multi-layer generation process. Specifically, MILD decomposes the
-          prediction into semantically disentangled layers, separately reconstructing each foreground instance and the
-          underlying background. To enhance contextual reasoning, we propose Human Morphology Guidance, a conditioning
-          mechanism that injects pose and parsing priors into the diffusion process. Furthermore, we develop Mask-Aware
-          Attention, an adaptive attention recalibration module designed to dynamically suppress semantic leakage
-          between masked and unmasked regions.
-        </p>
-        <p class="abstract-text">
-          We also contribute a high-quality dataset capturing pose variations, occlusions, and background complexity in
-          interactive scenarios. Extensive experiments demonstrate that MILD consistently outperforms existing methods
-          and sets a new state of the art in the challenging human erasing benchmarks.
+          Building on this foundation, we propose <span class="highlight">Multi-Layer Diffusion (MILD)</span>, a novel
+          multi-layer diffusion strategy for complex
+          and precise multi-IP aware human erasing. Specifically, MILD first decomposes the traditional generation
+          process into
+          semantically separated denoising pathways, enabling independent reconstruction of each foreground instance and
+          the
+          background. To enhance human-centric understanding, we introduce Human Morphology Guidance, a plug-and-play
+          guidance
+          module that integrates pose, parsing, and spatial relations into the generation process, thereby improving the
+          morphological awareness and promoting more effective restoration. We further present Spatially-Modulated
+          Attention, an
+          adaptive mechanism that leverages spatial mask priors to effectively modulate attention across semantic
+          regions,
+          resulting in fewer boundary artifacts and mitigated semantic leakage. Extensive experiments demonstrate that
+          MILD
+          consistently outperforms state-of-the-art methods on challenging human erasing benchmarks.
         </p>
       </div>
 
