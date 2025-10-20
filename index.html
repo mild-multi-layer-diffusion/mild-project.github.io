@@ -254,6 +254,309 @@
       font-weight: 600;
     }
 
+    .flex-composer-section {
+      text-align: center;
+      margin: 60px 0 40px 0;
+      padding: 0 50px;
+    }
+
+    .flex-composer-container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #f8f9fa;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .composer-controls:not(:last-child) {
+      margin-bottom: 40px;
+    }
+
+    .composer-title {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #2c3e50;
+      margin-bottom: 30px;
+    }
+
+    .composer-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 30px;
+      gap: 20px;
+    }
+
+    .input-image {
+      width: 120px;
+      height: 120px;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .decompose-button {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .decompose-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+    }
+
+    .layer-thumbnails {
+      display: none;
+      gap: 15px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .layer-thumbnails.show {
+      display: flex;
+    }
+
+    .layer-thumbnail {
+      width: 80px;
+      height: 80px;
+      border-radius: 8px;
+      object-fit: cover;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: 3px solid transparent;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .layer-thumbnail:hover {
+      transform: scale(1.05);
+      border-color: #667eea;
+      box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+    }
+
+    .layer-thumbnail.selected {
+      border-color: #667eea;
+      box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+    }
+
+    .canvas-edit-container {
+      display: flex;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .canvas-container {
+      flex: 2;
+      height: 300px;
+      border: 2px dashed #dee2e6;
+      border-radius: 12px;
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .edit-section {
+      flex: 1;
+      background: white;
+      border: 2px solid #e9ecef;
+      border-radius: 12px;
+      padding: 20px;
+      min-height: 300px;
+    }
+
+    .edit-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #2c3e50;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .layer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .no-layers-message {
+      text-align: center;
+      color: #6c757d;
+      font-style: italic;
+      padding: 20px;
+    }
+
+    .layer-item {
+      display: flex;
+      align-items: center;
+      padding: 8px 12px;
+      background: #f8f9fa;
+      border: 1px solid #dee2e6;
+      border-radius: 8px;
+      cursor: move;
+      transition: all 0.2s ease;
+    }
+
+    .layer-item:hover {
+      background: #e9ecef;
+      border-color: #adb5bd;
+    }
+
+    .layer-item.dragging {
+      opacity: 0.5;
+      transform: rotate(5deg);
+    }
+
+    .layer-item.selected {
+      background: #e3f2fd;
+      border-color: #2196f3;
+    }
+
+    .layer-preview {
+      width: 30px;
+      height: 30px;
+      border-radius: 4px;
+      object-fit: cover;
+      margin-right: 10px;
+      border: 1px solid #dee2e6;
+    }
+
+    .layer-name {
+      flex: 1;
+      font-size: 0.9rem;
+      color: #495057;
+      font-weight: 500;
+    }
+
+    .layer-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .control-row {
+      display: flex;
+      gap: 4px;
+      justify-content: center;
+    }
+
+    .layer-btn {
+      width: 24px;
+      height: 24px;
+      border: none;
+      border-radius: 4px;
+      background: #6c757d;
+      color: white;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      transition: all 0.2s ease;
+    }
+
+    .layer-btn:hover {
+      background: #495057;
+    }
+
+    .layer-btn:disabled {
+      background: #adb5bd;
+      cursor: not-allowed;
+    }
+
+    .layer-btn.move-up {
+      background: #28a745;
+    }
+
+    .layer-btn.move-down {
+      background: #ffc107;
+      color: #212529;
+    }
+
+    .layer-btn.move-top {
+      background: #007bff;
+    }
+
+    .layer-btn.move-bottom {
+      background: #dc3545;
+    }
+
+    .layer-btn.position {
+      background: #17a2b8;
+    }
+
+    .layer-btn.size {
+      background: #6f42c1;
+    }
+
+    .layer-btn.reset {
+      background: #fd7e14;
+    }
+
+    .layer-btn.lock {
+      background: #6c757d;
+    }
+
+    .layer-btn.lock.unlocked {
+      background: #28a745;
+      box-shadow: 0 0 10px rgba(40, 167, 69, 0.5);
+    }
+
+    .canvas-placeholder {
+      color: #6c757d;
+      font-size: 1.1rem;
+      font-style: italic;
+    }
+
+    .canvas-image {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    .layer-stack {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .stacked-layer {
+      position: absolute;
+      opacity: 0.9;
+      transition: opacity 0.2s ease;
+      cursor: default;
+      user-select: none;
+    }
+
+    .stacked-layer[data-locked="false"] {
+      cursor: move;
+    }
+
+    .stacked-layer:hover {
+      opacity: 1;
+    }
+
+    .stacked-layer.dragging {
+      opacity: 0.7;
+      cursor: grabbing !important;
+      transition: none;
+    }
+
     .try-this-section {
       text-align: center;
       margin: 60px 0 40px 0;
@@ -465,6 +768,63 @@
         padding: 15px 30px;
         font-size: 1rem;
       }
+
+      .flex-composer-section {
+        padding: 0 30px;
+      }
+
+      .flex-composer-container {
+        padding: 20px;
+      }
+
+      .composer-controls {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .layer-thumbnails {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .layer-thumbnail {
+        width: 60px;
+        height: 60px;
+      }
+
+      .input-image {
+        width: 100px;
+        height: 100px;
+      }
+
+      .canvas-container {
+        height: 250px;
+      }
+
+      .canvas-edit-container {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .edit-section {
+        min-height: 200px;
+      }
+
+      .layer-item {
+        padding: 6px 10px;
+      }
+
+      .layer-preview {
+        width: 25px;
+        height: 25px;
+        margin-right: 8px;
+      }
+
+      .layer-btn {
+        width: 20px;
+        height: 20px;
+        font-size: 0.6rem;
+      }
     }
   </style>
 </head>
@@ -569,6 +929,50 @@
       </div>
     </div>
 
+    <div class="flex-composer-section">
+      <div class="flex-composer-container">
+        <h2 class="composer-title">Flex Composer</h2>
+        
+        <!-- First Composition -->
+        <div class="composer-controls">
+          <img src="comps/input1.jpg" alt="Input Image" class="input-image" id="inputImage1">
+          <button class="decompose-button" onclick="decomposeImage(1)">Decompose</button>
+          <div class="layer-thumbnails" id="thumbnails1">
+            <img src="comps/ip1.png" alt="ip1" class="layer-thumbnail" onclick="addToCanvas('ip1', 1)" data-layer="ip1" data-group="1">
+            <img src="comps/ip2.png" alt="ip2" class="layer-thumbnail" onclick="addToCanvas('ip2', 1)" data-layer="ip2" data-group="1">
+            <img src="comps/ip3.png" alt="ip3" class="layer-thumbnail" onclick="addToCanvas('ip3', 1)" data-layer="ip3" data-group="1">
+            <img src="comps/background.png" alt="Background" class="layer-thumbnail" onclick="addToCanvas('background', 1)" data-layer="background" data-group="1">
+          </div>
+        </div>
+        
+        <!-- Second Composition -->
+        <div class="composer-controls">
+          <img src="comps/input2.png" alt="Input Image" class="input-image" id="inputImage2">
+          <button class="decompose-button" onclick="decomposeImage(2)">Decompose</button>
+          <div class="layer-thumbnails" id="thumbnails2">
+            <img src="comps/chair.png" alt="Chair" class="layer-thumbnail" onclick="addToCanvas('chair', 2)" data-layer="chair" data-group="2">
+            <img src="comps/desk.png" alt="Desk" class="layer-thumbnail" onclick="addToCanvas('desk', 2)" data-layer="desk" data-group="2">
+            <img src="comps/cat.png" alt="Cat" class="layer-thumbnail" onclick="addToCanvas('cat', 2)" data-layer="cat" data-group="2">
+            <img src="comps/bg2.png" alt="Background" class="layer-thumbnail" onclick="addToCanvas('bg2', 2)" data-layer="bg2" data-group="2">
+          </div>
+        </div>
+        
+        <div class="canvas-edit-container">
+          <div class="canvas-container" id="canvasContainer">
+            <div class="canvas-placeholder" id="canvasPlaceholder">Click on layer thumbnails to add them to the canvas</div>
+            <div class="layer-stack" id="layerStack"></div>
+          </div>
+          
+          <div class="edit-section" id="editSection">
+            <h3 class="edit-title">Layer Management</h3>
+            <div class="layer-list" id="layerList">
+              <div class="no-layers-message">No layers in canvas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <script>
       function eraseHuman(imageIndex) {
         const afterImage = document.getElementById(`afterImage${imageIndex}`);
@@ -594,6 +998,626 @@
           placeholderText.style.display = 'block';
         }, 3000);
       }
+
+      // Flex Composer functionality
+      let canvasLayers = [];
+      let layerOrder = [];
+      let draggedElement = null;
+      
+      // Mouse drag state
+      let isDraggingLayer = false;
+      let draggedLayer = null;
+      let dragStartX = 0;
+      let dragStartY = 0;
+      let layerStartX = 0;
+      let layerStartY = 0;
+
+      function decomposeImage(groupId) {
+        // Simulate decomposition process
+        const button = document.querySelector(`button[onclick="decomposeImage(${groupId})"]`);
+        const originalText = button.textContent;
+        const layerThumbnails = document.getElementById(`thumbnails${groupId}`);
+        
+        button.textContent = 'Decomposing...';
+        button.disabled = true;
+        
+        // Simulate processing time
+        setTimeout(() => {
+          button.textContent = originalText;
+          button.disabled = false;
+          
+          // Show layer thumbnails container
+          layerThumbnails.classList.add('show');
+          
+          // Show layer thumbnails with animation
+          const thumbnails = layerThumbnails.querySelectorAll('.layer-thumbnail');
+          thumbnails.forEach((thumb, index) => {
+            setTimeout(() => {
+              thumb.style.opacity = '0';
+              thumb.style.transform = 'scale(0.8)';
+              thumb.style.transition = 'all 0.3s ease';
+              
+              setTimeout(() => {
+                thumb.style.opacity = '1';
+                thumb.style.transform = 'scale(1)';
+              }, 100);
+            }, index * 100);
+          });
+        }, 1500);
+      }
+
+      function addToCanvas(layerType, groupId) {
+        const canvasContainer = document.getElementById('canvasContainer');
+        const canvasPlaceholder = document.getElementById('canvasPlaceholder');
+        const layerStack = document.getElementById('layerStack');
+        
+        // Check if layer already exists in canvas
+        const existingLayer = document.getElementById(`layer-${layerType}`);
+        
+        if (existingLayer) {
+          // Remove existing layer
+          existingLayer.style.opacity = '0';
+          existingLayer.style.transform = 'scale(0.8)';
+          existingLayer.style.transition = 'all 0.3s ease';
+          
+          setTimeout(() => {
+            existingLayer.remove();
+            const index = canvasLayers.indexOf(layerType);
+            if (index > -1) {
+              canvasLayers.splice(index, 1);
+              layerOrder.splice(index, 1);
+            }
+            
+            // Update z-index for remaining layers
+            updateLayerZIndex();
+            
+            // Update thumbnail selection
+            updateThumbnailSelection();
+            
+            // Update layer list
+            updateLayerList();
+            
+            // Show placeholder if no layers left
+            if (canvasLayers.length === 0) {
+              canvasPlaceholder.style.display = 'block';
+              canvasContainer.style.borderStyle = 'dashed';
+              canvasContainer.style.borderColor = '#dee2e6';
+            }
+          }, 300);
+          
+          return;
+        }
+        
+        // Hide placeholder text
+        canvasPlaceholder.style.display = 'none';
+        
+        // Create new layer element
+        const layerElement = document.createElement('img');
+        layerElement.src = `comps/${layerType}.png`;
+        layerElement.className = 'stacked-layer';
+        layerElement.id = `layer-${layerType}`;
+        
+        // Initialize layer in default state
+        layerElement.dataset.x = '0';
+        layerElement.dataset.y = '0';
+        layerElement.dataset.scale = '1';
+        layerElement.dataset.locked = 'true'; // Default locked
+        
+        // Set initial styles - full size and centered
+        layerElement.style.left = '0px';
+        layerElement.style.top = '0px';
+        layerElement.style.width = '100%';
+        layerElement.style.height = '100%';
+        layerElement.style.objectFit = 'contain';
+        
+        // Add mouse drag event listeners
+        layerElement.addEventListener('mousedown', handleLayerMouseDown);
+        
+        // Add to canvas
+        layerStack.appendChild(layerElement);
+        canvasLayers.push(layerType);
+        layerOrder.push(layerType);
+        
+        // Update z-index for all layers (background layers always at bottom)
+        updateLayerZIndex();
+        
+        // Add visual feedback
+        layerElement.style.opacity = '0';
+        layerElement.style.transform = 'scale(0.8)';
+        layerElement.style.transition = 'all 0.3s ease';
+        
+        setTimeout(() => {
+          layerElement.style.opacity = '0.9';
+          layerElement.style.transform = 'scale(1)';
+        }, 50);
+        
+        // Update thumbnail selection
+        updateThumbnailSelection();
+        
+        // Update layer list
+        updateLayerList();
+        
+        // Show canvas container
+        canvasContainer.style.borderStyle = 'solid';
+        canvasContainer.style.borderColor = '#667eea';
+      }
+
+      function updateLayerZIndex() {
+        const layers = document.querySelectorAll('.stacked-layer');
+        let zIndex = 1;
+        
+        // First, set background layers to bottom (z-index: 1)
+        layers.forEach(layer => {
+          if (layer.id.includes('background') || layer.id.includes('bg2')) {
+            layer.style.zIndex = '1';
+          }
+        });
+        
+        // Then set other layers on top based on layerOrder
+        layerOrder.forEach(layerType => {
+          const layer = document.getElementById(`layer-${layerType}`);
+          if (layer && !layerType.includes('background') && !layerType.includes('bg2')) {
+            layer.style.zIndex = (++zIndex).toString();
+          }
+        });
+      }
+
+      function updateThumbnailSelection() {
+        const thumbnails = document.querySelectorAll('.layer-thumbnail');
+        thumbnails.forEach(thumb => {
+          const layerType = thumb.dataset.layer;
+          if (canvasLayers.includes(layerType)) {
+            thumb.classList.add('selected');
+          } else {
+            thumb.classList.remove('selected');
+          }
+        });
+      }
+
+      function updateLayerList() {
+        const layerList = document.getElementById('layerList');
+        const noLayersMessage = layerList.querySelector('.no-layers-message');
+        
+        // Clear existing layer items
+        const existingItems = layerList.querySelectorAll('.layer-item');
+        existingItems.forEach(item => item.remove());
+        
+        if (canvasLayers.length === 0) {
+          if (!noLayersMessage) {
+                layerList.innerHTML = '<div class="no-layers-message">No layers in canvas</div>';
+              }
+          return;
+        }
+        
+        // Remove no layers message
+        if (noLayersMessage) {
+          noLayersMessage.remove();
+        }
+        
+        // Create layer items in reverse order (top layer first)
+        const reversedOrder = [...layerOrder].reverse();
+        reversedOrder.forEach((layerType, index) => {
+          const layerItem = createLayerItem(layerType, index);
+          layerList.appendChild(layerItem);
+        });
+      }
+
+      function createLayerItem(layerType, index) {
+        const layerItem = document.createElement('div');
+        layerItem.className = 'layer-item';
+        layerItem.draggable = true;
+        layerItem.dataset.layerType = layerType;
+        
+        const preview = document.createElement('img');
+        preview.src = `comps/${layerType}.png`;
+        preview.className = 'layer-preview';
+        preview.alt = layerType;
+        
+        const name = document.createElement('span');
+        name.className = 'layer-name';
+        name.textContent = layerType.charAt(0).toUpperCase() + layerType.slice(1);
+        
+        const controls = document.createElement('div');
+        controls.className = 'layer-controls';
+        
+        // First row: Layer order controls
+        const orderRow = document.createElement('div');
+        orderRow.className = 'control-row';
+        
+        const moveUpBtn = document.createElement('button');
+        moveUpBtn.className = 'layer-btn move-up';
+        moveUpBtn.innerHTML = '↑';
+        moveUpBtn.title = 'Move up';
+        moveUpBtn.onclick = (e) => {
+          e.stopPropagation();
+          moveLayerUp(layerType);
+        };
+        
+        const moveDownBtn = document.createElement('button');
+        moveDownBtn.className = 'layer-btn move-down';
+        moveDownBtn.innerHTML = '↓';
+        moveDownBtn.title = 'Move down';
+        moveDownBtn.onclick = (e) => {
+          e.stopPropagation();
+          moveLayerDown(layerType);
+        };
+        
+        const moveTopBtn = document.createElement('button');
+        moveTopBtn.className = 'layer-btn move-top';
+        moveTopBtn.innerHTML = '⤴';
+        moveTopBtn.title = 'Move to top';
+        moveTopBtn.onclick = (e) => {
+          e.stopPropagation();
+          moveLayerToTop(layerType);
+        };
+        
+        const moveBottomBtn = document.createElement('button');
+        moveBottomBtn.className = 'layer-btn move-bottom';
+        moveBottomBtn.innerHTML = '⤵';
+        moveBottomBtn.title = 'Move to bottom';
+        moveBottomBtn.onclick = (e) => {
+          e.stopPropagation();
+          moveLayerToBottom(layerType);
+        };
+        
+        orderRow.appendChild(moveUpBtn);
+        orderRow.appendChild(moveDownBtn);
+        orderRow.appendChild(moveTopBtn);
+        orderRow.appendChild(moveBottomBtn);
+        
+        // Second row: Position controls
+        const positionRow = document.createElement('div');
+        positionRow.className = 'control-row';
+        
+        const moveLeftBtn = document.createElement('button');
+        moveLeftBtn.className = 'layer-btn position';
+        moveLeftBtn.innerHTML = '←';
+        moveLeftBtn.title = 'Move left';
+        moveLeftBtn.onclick = (e) => {
+          e.stopPropagation();
+          moveLayerPosition(layerType, 'left');
+        };
+        
+        const moveRightBtn = document.createElement('button');
+        moveRightBtn.className = 'layer-btn position';
+        moveRightBtn.innerHTML = '→';
+        moveRightBtn.title = 'Move right';
+        moveRightBtn.onclick = (e) => {
+          e.stopPropagation();
+          moveLayerPosition(layerType, 'right');
+        };
+        
+        const moveUpPosBtn = document.createElement('button');
+        moveUpPosBtn.className = 'layer-btn position';
+        moveUpPosBtn.innerHTML = '↑';
+        moveUpPosBtn.title = 'Move up';
+        moveUpPosBtn.onclick = (e) => {
+          e.stopPropagation();
+          moveLayerPosition(layerType, 'up');
+        };
+        
+        const moveDownPosBtn = document.createElement('button');
+        moveDownPosBtn.className = 'layer-btn position';
+        moveDownPosBtn.innerHTML = '↓';
+        moveDownPosBtn.title = 'Move down';
+        moveDownPosBtn.onclick = (e) => {
+          e.stopPropagation();
+          moveLayerPosition(layerType, 'down');
+        };
+        
+        positionRow.appendChild(moveLeftBtn);
+        positionRow.appendChild(moveRightBtn);
+        positionRow.appendChild(moveUpPosBtn);
+        positionRow.appendChild(moveDownPosBtn);
+        
+        // Third row: Size controls
+        const sizeRow = document.createElement('div');
+        sizeRow.className = 'control-row';
+        
+        const shrinkBtn = document.createElement('button');
+        shrinkBtn.className = 'layer-btn size';
+        shrinkBtn.innerHTML = '−';
+        shrinkBtn.title = 'Shrink';
+        shrinkBtn.onclick = (e) => {
+          e.stopPropagation();
+          adjustLayerSize(layerType, 'shrink');
+        };
+        
+        const expandBtn = document.createElement('button');
+        expandBtn.className = 'layer-btn size';
+        expandBtn.innerHTML = '+';
+        expandBtn.title = 'Expand';
+        expandBtn.onclick = (e) => {
+          e.stopPropagation();
+          adjustLayerSize(layerType, 'expand');
+        };
+        
+        const lockBtn = document.createElement('button');
+        lockBtn.className = 'layer-btn lock';
+        lockBtn.innerHTML = '🔒';
+        lockBtn.title = 'Toggle drag lock';
+        lockBtn.dataset.locked = 'true';
+        lockBtn.onclick = (e) => {
+          e.stopPropagation();
+          toggleLayerLock(layerType, lockBtn);
+        };
+        
+        const resetBtn = document.createElement('button');
+        resetBtn.className = 'layer-btn reset';
+        resetBtn.innerHTML = '↺';
+        resetBtn.title = 'Reset to default';
+        resetBtn.onclick = (e) => {
+          e.stopPropagation();
+          resetLayerToDefault(layerType);
+        };
+        
+        sizeRow.appendChild(shrinkBtn);
+        sizeRow.appendChild(expandBtn);
+        sizeRow.appendChild(lockBtn);
+        sizeRow.appendChild(resetBtn);
+        
+        controls.appendChild(orderRow);
+        controls.appendChild(positionRow);
+        controls.appendChild(sizeRow);
+        
+        layerItem.appendChild(preview);
+        layerItem.appendChild(name);
+        layerItem.appendChild(controls);
+        
+        // Remove drag and drop functionality for easier control
+        
+        return layerItem;
+      }
+
+      function moveLayerUp(layerType) {
+        const currentIndex = layerOrder.indexOf(layerType);
+        if (currentIndex < layerOrder.length - 1) {
+          // Don't move background layers up
+          if (layerType.includes('background') || layerType.includes('bg2')) {
+            return;
+          }
+          
+          const nextIndex = currentIndex + 1;
+          [layerOrder[currentIndex], layerOrder[nextIndex]] = [layerOrder[nextIndex], layerOrder[currentIndex]];
+          updateLayerZIndex();
+          updateLayerList();
+        }
+      }
+
+      function moveLayerDown(layerType) {
+        const currentIndex = layerOrder.indexOf(layerType);
+        if (currentIndex > 0) {
+          const prevIndex = currentIndex - 1;
+          // Don't move below background layers
+          if (layerOrder[prevIndex].includes('background') || layerOrder[prevIndex].includes('bg2')) {
+            return;
+          }
+          
+          [layerOrder[currentIndex], layerOrder[prevIndex]] = [layerOrder[prevIndex], layerOrder[currentIndex]];
+          updateLayerZIndex();
+          updateLayerList();
+        }
+      }
+
+      function moveLayerToTop(layerType) {
+        if (layerType.includes('background') || layerType.includes('bg2')) {
+          return;
+        }
+        
+        const currentIndex = layerOrder.indexOf(layerType);
+        layerOrder.splice(currentIndex, 1);
+        layerOrder.push(layerType);
+        updateLayerZIndex();
+        updateLayerList();
+      }
+
+      function moveLayerToBottom(layerType) {
+        if (layerType.includes('background') || layerType.includes('bg2')) {
+          return;
+        }
+        
+        const currentIndex = layerOrder.indexOf(layerType);
+        layerOrder.splice(currentIndex, 1);
+        
+        // Find the first background layer position
+        let insertIndex = 0;
+        for (let i = 0; i < layerOrder.length; i++) {
+          if (layerOrder[i].includes('background') || layerOrder[i].includes('bg2')) {
+            insertIndex = i + 1;
+          }
+        }
+        
+        layerOrder.splice(insertIndex, 0, layerType);
+        updateLayerZIndex();
+        updateLayerList();
+      }
+
+
+      // Layer position and size control functions
+      function moveLayerPosition(layerType, direction) {
+        const layer = document.getElementById(`layer-${layerType}`);
+        if (!layer) return;
+        
+        const step = 20;
+        let x = parseInt(layer.dataset.x) || 0;
+        let y = parseInt(layer.dataset.y) || 0;
+        const mode = layer.dataset.mode;
+        const wasAtCenter = (x === 0 && y === 0);
+        
+        // Calculate new position (no boundaries)
+        switch (direction) {
+          case 'left':
+            x = x - step;
+            break;
+          case 'right':
+            x = x + step;
+            break;
+          case 'up':
+            y = y - step;
+            break;
+          case 'down':
+            y = y + step;
+            break;
+        }
+        
+        // Update data
+        layer.dataset.x = x.toString();
+        layer.dataset.y = y.toString();
+        
+        // Set position
+        layer.style.left = x + 'px';
+        layer.style.top = y + 'px';
+        
+        // Debug info
+        console.log(`Moving ${layerType} ${direction}: newPos=(${x},${y})`);
+      }
+
+      function adjustLayerSize(layerType, action) {
+        const layer = document.getElementById(`layer-${layerType}`);
+        if (!layer) return;
+        
+        const step = 0.1;
+        let scale = parseFloat(layer.dataset.scale) || 1.0;
+        
+        if (action === 'shrink') {
+          scale = Math.max(0.3, scale - step);
+        } else if (action === 'expand') {
+          scale = Math.min(2.0, scale + step);
+        }
+        
+        layer.dataset.scale = scale.toString();
+        layer.style.transform = `scale(${scale})`;
+        layer.style.transformOrigin = 'center center';
+      }
+
+      function resetLayerToDefault(layerType) {
+        const layer = document.getElementById(`layer-${layerType}`);
+        if (!layer) return;
+        
+        // Reset all data
+        layer.dataset.x = '0';
+        layer.dataset.y = '0';
+        layer.dataset.scale = '1';
+        
+        // Reset styles
+        layer.style.left = '0px';
+        layer.style.top = '0px';
+        layer.style.width = '100%';
+        layer.style.height = '100%';
+        layer.style.objectFit = 'contain';
+        layer.style.transform = 'scale(1)';
+        layer.style.transformOrigin = 'center center';
+      }
+
+      // Toggle layer lock
+      function toggleLayerLock(layerType, buttonElement) {
+        const layer = document.getElementById(`layer-${layerType}`);
+        if (!layer) return;
+        
+        const isLocked = layer.dataset.locked === 'true';
+        
+        if (isLocked) {
+          // Unlock
+          layer.dataset.locked = 'false';
+          buttonElement.dataset.locked = 'false';
+          buttonElement.classList.add('unlocked');
+          buttonElement.innerHTML = '🔓';
+          buttonElement.title = 'Drag enabled - Click to lock';
+          console.log(`Unlocked layer: ${layerType}`);
+        } else {
+          // Lock
+          layer.dataset.locked = 'true';
+          buttonElement.dataset.locked = 'true';
+          buttonElement.classList.remove('unlocked');
+          buttonElement.innerHTML = '🔒';
+          buttonElement.title = 'Drag disabled - Click to unlock';
+          console.log(`Locked layer: ${layerType}`);
+        }
+      }
+
+      // Mouse drag handlers
+      function handleLayerMouseDown(e) {
+        e.preventDefault();
+        
+        const layer = e.target;
+        
+        // Check if layer is locked
+        if (layer.dataset.locked === 'true') {
+          console.log(`Layer ${layer.id} is locked, cannot drag`);
+          return;
+        }
+        
+        isDraggingLayer = true;
+        draggedLayer = layer;
+        
+        // Record start position
+        dragStartX = e.clientX;
+        dragStartY = e.clientY;
+        
+        // Get current layer position
+        layerStartX = parseInt(draggedLayer.dataset.x) || 0;
+        layerStartY = parseInt(draggedLayer.dataset.y) || 0;
+        
+        // Add dragging class
+        draggedLayer.classList.add('dragging');
+        
+        // Add global mouse event listeners
+        document.addEventListener('mousemove', handleLayerMouseMove);
+        document.addEventListener('mouseup', handleLayerMouseUp);
+        
+        console.log(`Start dragging: ${draggedLayer.id} from (${layerStartX}, ${layerStartY})`);
+      }
+
+      function handleLayerMouseMove(e) {
+        if (!isDraggingLayer || !draggedLayer) return;
+        
+        // Calculate movement
+        const deltaX = e.clientX - dragStartX;
+        const deltaY = e.clientY - dragStartY;
+        
+        // Calculate new position
+        const newX = layerStartX + deltaX;
+        const newY = layerStartY + deltaY;
+        
+        // Update layer position
+        draggedLayer.dataset.x = newX.toString();
+        draggedLayer.dataset.y = newY.toString();
+        draggedLayer.style.left = newX + 'px';
+        draggedLayer.style.top = newY + 'px';
+      }
+
+      function handleLayerMouseUp(e) {
+        if (!isDraggingLayer) return;
+        
+        console.log(`End dragging: ${draggedLayer.id} at (${draggedLayer.dataset.x}, ${draggedLayer.dataset.y})`);
+        
+        // Remove dragging class
+        if (draggedLayer) {
+          draggedLayer.classList.remove('dragging');
+        }
+        
+        // Reset state
+        isDraggingLayer = false;
+        draggedLayer = null;
+        
+        // Remove global mouse event listeners
+        document.removeEventListener('mousemove', handleLayerMouseMove);
+        document.removeEventListener('mouseup', handleLayerMouseUp);
+      }
+
+      // Initialize canvas
+      document.addEventListener('DOMContentLoaded', function() {
+        const canvasContainer = document.getElementById('canvasContainer');
+        if (canvasContainer) {
+          canvasContainer.addEventListener('click', function() {
+            if (canvasLayers.length === 0) {
+              // If canvas is empty, show placeholder again
+              const canvasPlaceholder = document.getElementById('canvasPlaceholder');
+              canvasPlaceholder.style.display = 'block';
+            }
+          });
+        }
+      });
     </script>
 
     <div class="bottom-section">
